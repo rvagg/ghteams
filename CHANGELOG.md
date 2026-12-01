@@ -1,3 +1,9 @@
+## [1.0.16](https://github.com/rvagg/ghteams/compare/v1.0.15...v1.0.16) (2026-12-01)
+
+### Trivial Changes
+
+* **deps:** bump the github-actions-minor-patch group with 2 updates ([#22](https://github.com/rvagg/ghteams/issues/22)) ([ba2eccb](https://github.com/rvagg/ghteams/commit/ba2eccb134cd5a04572f877da9060a228510de7a))
+
 ## [1.0.15](https://github.com/rvagg/ghteams/compare/v1.0.14...v1.0.15) (2026-11-04)
 
 ### Trivial Changes
