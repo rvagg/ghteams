@@ -1,3 +1,9 @@
+## [1.0.17](https://github.com/rvagg/ghteams/compare/v1.0.16...v1.0.17) (2026-12-01)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#23](https://github.com/rvagg/ghteams/issues/23)) ([9e0ce5b](https://github.com/rvagg/ghteams/commit/9e0ce5ba358230eda634ec4e6ca7c8df1de8fede))
+
 ## [1.0.16](https://github.com/rvagg/ghteams/compare/v1.0.15...v1.0.16) (2026-12-01)
 
 ### Trivial Changes
